@@ -1,1 +1,4 @@
-Welcome to the bigzhan wiki!
+# bigzhan
+
+## contents
+* [startup](startup)
